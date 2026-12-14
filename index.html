@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090707">
+  <meta name="description" content="A special cinematic birthday celebration for Lenore.">
+  <title>Vincenzo — The Birthday Affair</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="loader">
+    <div class="loader-content">
+      <p>AN EXCLUSIVE CELEBRATION</p>
+      <h1>VINCENZO</h1>
+      <span>THE BIRTHDAY AFFAIR</span>
+    </div>
+  </div>
+
+  <div class="ambient-glow"></div>
+  <div class="balloon-container" aria-hidden="true">
+    <span class="balloon gold">🎈</span>
+    <span class="balloon wine">🎈</span>
+    <span class="balloon black">🎈</span>
+    <span class="balloon gold">🎈</span>
+    <span class="balloon wine">🎈</span>
+    <span class="balloon black">🎈</span>
+  </div>
+
+  <div id="sparkles" aria-hidden="true"></div>
+
+  <!-- OPENING -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">A DATE WITH DESTINY</p>
+      <h1>VINCENZO</h1>
+      <div class="gold-line"></div>
+      <p class="hero-subtitle">THE BIRTHDAY AFFAIR</p>
+
+      <div class="cake-stage">
+        <div class="cake-glow"></div>
+        <div class="chocolate-cake" aria-label="Chocolate birthday cake">
+          <div class="candle">
+            <div class="flame" id="flame"></div>
+            <div class="wick"></div>
+          </div>
+          <div class="cake-top">
+            <span class="strawberry">🍓</span>
+            <span class="strawberry">🍓</span>
+            <span class="cream">✦</span>
+          </div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="cake-caption">A SWEET MOMENT FOR SOMEONE SPECIAL</p>
+      </div>
+
+      <h2 class="wish-title">Make a Wish, Lenore!</h2>
+      <p class="wish-subtitle">Close your eyes. Make it magical.</p>
+      <button class="gold-button" id="wishButton">BLOW THE CANDLE ✨</button>
+      <p id="wishMessage" class="wish-message"></p>
+      <button class="gold-button hidden" id="enterButton">ENTER THE CELEBRATION →</button>
+    </div>
+  </header>
+
+  <main id="celebration" class="hidden">
+
+    <!-- VINCENZO -->
+    <section class="section" id="vincenzo">
+      <p class="eyebrow">A SPECIAL MESSAGE</p>
+      <h2>Greetings from Vincenzo</h2>
+      <div class="image-frame">
+        <img src="images/vincenzo-birthday-wish.png"
+             alt="Vincenzo's birthday greeting for Lenore">
+      </div>
+      <p class="section-description">
+        Even the most serious consigliere has a special birthday wish today.
+      </p>
+      <div class="image-frame secondary-frame">
+        <img src="images/vincenzo-original.jpg"
+             alt="Vincenzo Cassano">
+      </div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="section" id="memories">
+      <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+      <h2>Our Little Memories</h2>
+      <div class="featured-memory">
+        <img src="images/lenore-collage.jpg"
+             alt="Original STELON memory collage">
+        <p class="memory-caption">#STELON — A MEMORY TO KEEP ♡</p>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="section" id="letter">
+      <p class="eyebrow">STRICTLY CONFIDENTIAL</p>
+      <h2>A Letter for Lenore</h2>
+      <p class="section-description">One envelope. Ten heartfelt paragraphs.</p>
+      <div class="envelope" id="envelope">
+        <div class="envelope-seal">V</div>
+        <div class="letter-content">
+          <!-- EXACT APPROVED BIRTHDAY LETTER WILL GO HERE -->
+          <div id="birthdayLetter"></div>
+        </div>
+      </div>
+      <button class="gold-button" id="letterButton">OPEN THE LETTER 💌</button>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="timeline">
+      <p class="eyebrow">THE STORY CONTINUES</p>
+      <h2>A Friendship Timeline</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>01</span>
+          <h3>The Beginning</h3>
+          <p>Every beautiful story has a beginning.</p>
+        </div>
+        <div class="timeline-item">
+          <span>02</span>
+          <h3>The Memories</h3>
+          <p>Little moments that became special.</p>
+        </div>
+        <div class="timeline-item">
+          <span>03</span>
+          <h3>Today</h3>
+          <p>A celebration made especially for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL -->
+    <section class="section" id="special">
+      <p class="eyebrow">A FEW REASONS</p>
+      <h2>Why You're Special</h2>
+      <div class="reason-grid">
+        <article class="reason-card">
+          <span>✦</span>
+          <h3>Your Smile</h3>
+          <p>May it always find a reason to shine.</p>
+        </article>
+        <article class="reason-card">
+          <span>♡</span>
+          <h3>Your Kindness</h3>
+          <p>Never lose the beautiful energy you carry.</p>
+        </article>
+        <article class="reason-card">
+          <span>✧</span>
+          <h3>Your Dreams</h3>
+          <p>May life bring you closer to every dream.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ONE QUESTION QUIZ -->
+    <section class="section" id="quiz">
+      <p class="eyebrow">A LITTLE TEST</p>
+      <h2>The Birthday Quiz</h2>
+      <div class="quiz-card">
+        <p class="quiz-number">QUESTION NO. 01</p>
+        <h3>stella ko sabse jyada khane mai kya pasand hai</h3>
+        <div class="quiz-options" id="quizOptions">
+          <button class="quiz-option" data-answer="1">1. Dhokla</button>
+          <button class="quiz-option" data-answer="2">2. samosa</button>
+          <button class="quiz-option" data-answer="3">3. pizza</button>
+          <button class="quiz-option" data-answer="4">4. jalebi phapda</button>
+        </div>
+        <button class="gold-button" id="submitQuiz">SUBMIT ANSWER</button>
+        <p id="quizResult" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- MYSTERY GIFT -->
+    <section class="section" id="gift">
+      <p class="eyebrow">TOP SECRET • AUTHORIZED ACCESS ONLY</p>
+      <h2>The Mystery Gift</h2>
+      <div class="briefcase" id="briefcase">💼</div>
+      <p class="section-description">A little surprise is waiting inside.</p>
+      <button class="gold-button" id="giftButton">UNLOCK THE BRIEFCASE</button>
+      <p id="giftMessage" aria-live="polite"></p>
+    </section>
+
+    <!-- FINALE -->
+    <section class="section finale" id="finale">
+      <p class="eyebrow">THE FINAL CHAPTER</p>
+      <h2>HAPPY BIRTHDAY</h2>
+      <h1>LENORE ♡</h1>
+      <p>May your life always sparkle with happiness.</p>
+      <button class="gold-button" id="fireworksButton">LIGHT UP THE NIGHT ✨</button>
+      <div id="fireworks" aria-hidden="true"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="gold-line"></div>
+    <p>VINCENZO — THE BIRTHDAY AFFAIR</p>
+    <p>CRAFTED FOR LENORE WITH LOVE ♡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
