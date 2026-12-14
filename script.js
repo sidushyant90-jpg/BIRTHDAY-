@@ -74,31 +74,41 @@ if (letterButton && envelope) {
   });
 }
 
+ 
 // 5. BIRTHDAY QUIZ
-const quizForm = document.getElementById("quizForm");
+const quizOptions = document.querySelectorAll(".quiz-option");
+const submitQuiz = document.getElementById("submitQuiz");
 const quizResult = document.getElementById("quizResult");
 
-if (quizForm) {
-  quizForm.addEventListener("submit", (event) => {
-    event.preventDefault();
+let selectedAnswer = null;
 
-    const selected = document.querySelector(
-      'input[name="quiz"]:checked'
+quizOptions.forEach((option) => {
+  option.addEventListener("click", () => {
+    quizOptions.forEach((item) =>
+      item.classList.remove("selected")
     );
 
-    if (!selected) {
-      if (quizResult) quizResult.textContent = "Choose an answer first!";
+    option.classList.add("selected");
+    selectedAnswer = option.dataset.answer;
+    quizResult.textContent = "";
+  });
+});
+
+if (submitQuiz) {
+  submitQuiz.addEventListener("click", () => {
+    if (!selectedAnswer) {
+      quizResult.textContent = "Please select an answer first!";
       return;
     }
 
-    if (quizResult) {
-      quizResult.textContent =
-        selected.value === "1"
-          ? "Correct! 🎉 Stella loves Dhokla! 💗"
-          : "Not quite! Try again! ✨";
+    if (selectedAnswer === "1") {
+      quizResult.textContent = "Correct! 🎉 Stella loves Dhokla! 💗";
+    } else {
+      quizResult.textContent = "Not quite! Try again! ✨";
     }
   });
 }
+
 
 // 6. GOLDEN MYSTERY GIFT
 const giftButton = document.getElementById("giftButton");
