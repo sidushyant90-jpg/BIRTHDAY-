@@ -4,6 +4,15 @@
    Luxury Birthday Website
 ===================================== */
 
+// LOADER
+window.addEventListener("load", () => {
+  const loader = document.getElementById("loader");
+
+  setTimeout(() => {
+    if (loader) loader.classList.add("hidden");
+  }, 2000);
+});
+
 // 1. ELEMENTS
 const wishButton = document.getElementById("wishButton");
 const enterButton = document.getElementById("enterButton");
