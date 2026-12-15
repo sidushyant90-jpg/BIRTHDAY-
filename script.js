@@ -7,7 +7,7 @@
 // 1. ELEMENTS
 const wishButton = document.getElementById("wishButton");
 const enterButton = document.getElementById("enterButton");
-const candle = document.querySelector(".flame");
+const candle = document.getElementById("flame");
 const celebration = document.getElementById("celebration");
 const letterButton = document.getElementById("letterButton");
 const envelope = document.getElementById("envelope");
